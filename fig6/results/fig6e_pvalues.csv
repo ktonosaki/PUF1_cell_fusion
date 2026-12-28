@@ -1,2 +1,0 @@
-panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
-Fig. 6e,Aborted seeds (%),pDD65:mNG-PUF1,pDD65:mNG-puf1C237Y,P = 0.0106,0.010559187826942647,0.010559187826942647,3,3,independent_line_mean,16.27525112073243,8.67853291280826,23.871969328656604,percentage_points,Welch t-test (two-sided),8.652576539674753,t,2.1431065528153184,none,1,selected_panel,selected_panel,0.1

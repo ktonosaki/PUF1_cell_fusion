@@ -1,2 +1,0 @@
-panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
-Fig. 6b,Pollen tube arrival (%),pDD65:mNG-PUF1,pDD65:mNG-puf1C237Y,P = 0.992,0.9923012705916318,0.9923012705916318,3,3,independent_line_mean,0.008166503614361886,-2.259120003819111,2.275453011047835,percentage_points,Welch t-test (two-sided),0.010313526542286917,t,3.71238673830344,none,1,selected_panel,selected_panel,1.0
