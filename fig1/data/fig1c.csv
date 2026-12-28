@@ -1,0 +1,20 @@
+group,replicate,outcome,percent,denominator
+WT,1,SE fusion defect (%),4.0,50
+WT,2,SE fusion defect (%),6.12244897959184,49
+WT,3,SE fusion defect (%),6.45161290322581,62
+sef17,1,SE fusion defect (%),50.0,56
+sef17,2,SE fusion defect (%),64.0625,64
+sef17,3,SE fusion defect (%),54.9019607843137,51
+sef17,4,SE fusion defect (%),70.0,60
+At5g52140 compl1,1,SE fusion defect (%),13.4615384615385,52
+At5g52140 compl1,2,SE fusion defect (%),8.0,50
+At5g52140 compl1,3,SE fusion defect (%),6.0,50
+At5g52140 compl1,4,SE fusion defect (%),7.5,40
+At5g52140 compl2,1,SE fusion defect (%),4.34782608695652,46
+At5g52140 compl2,2,SE fusion defect (%),15.0,40
+At5g52140 compl2,3,SE fusion defect (%),4.25531914893617,47
+At5g52140 compl2,4,SE fusion defect (%),10.2040816326531,49
+At5g52140 compl3,1,SE fusion defect (%),10.2040816326531,49
+At5g52140 compl3,2,SE fusion defect (%),2.0,50
+At5g52140 compl3,3,SE fusion defect (%),8.47457627118644,59
+At5g52140 compl3,4,SE fusion defect (%),8.92857142857143,56

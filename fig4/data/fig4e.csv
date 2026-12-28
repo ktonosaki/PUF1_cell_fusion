@@ -1,0 +1,31 @@
+group,replicate,outcome,percent,denominator
+pDD65:mNG-PUF1 line2,1,mNG migration (%),83.3333333333333,54
+pDD65:mNG-PUF1 line2,2,mNG migration (%),96.0,50
+pDD65:mNG-PUF1 line2,3,mNG migration (%),79.2452830188679,53
+pDD65:mNG-PUF1 line2,4,mNG migration (%),75.6756756756757,37
+pDD65:mNG-PUF1 line2,5,mNG migration (%),82.6923076923077,52
+pDD65:mNG-PUF1 line3,1,mNG migration (%),95.1612903225806,62
+pDD65:mNG-PUF1 line3,2,mNG migration (%),92.5925925925926,54
+pDD65:mNG-PUF1 line3,3,mNG migration (%),100.0,66
+pDD65:mNG-PUF1 line3,4,mNG migration (%),97.3684210526316,38
+pDD65:mNG-PUF1 line3,5,mNG migration (%),98.2142857142857,56
+pDD65:mNG-PUF1 line5,1,mNG migration (%),92.3076923076923,65
+pDD65:mNG-PUF1 line5,2,mNG migration (%),96.551724137931,58
+pDD65:mNG-PUF1 line5,3,mNG migration (%),89.8305084745763,59
+pDD65:mNG-PUF1 line5,4,mNG migration (%),88.2352941176471,68
+pDD65:mNG-PUF1 line5,5,mNG migration (%),93.1034482758621,58
+pDD65:mNG-puf1C237Yline1,1,mNG migration (%),0.0,63
+pDD65:mNG-puf1C237Yline1,2,mNG migration (%),0.0,61
+pDD65:mNG-puf1C237Yline1,3,mNG migration (%),0.0,47
+pDD65:mNG-puf1C237Yline1,4,mNG migration (%),0.0,55
+pDD65:mNG-puf1C237Yline1,5,mNG migration (%),3.7037037037037,54
+pDD65:mNG-puf1C237Yline3,1,mNG migration (%),0.0,64
+pDD65:mNG-puf1C237Yline3,2,mNG migration (%),0.0,51
+pDD65:mNG-puf1C237Yline3,3,mNG migration (%),0.0,69
+pDD65:mNG-puf1C237Yline3,4,mNG migration (%),0.0,65
+pDD65:mNG-puf1C237Yline3,5,mNG migration (%),0.0,54
+pDD65:mNG-puf1C237Yline4,1,mNG migration (%),0.0,54
+pDD65:mNG-puf1C237Yline4,2,mNG migration (%),0.0,49
+pDD65:mNG-puf1C237Yline4,3,mNG migration (%),0.0,59
+pDD65:mNG-puf1C237Yline4,4,mNG migration (%),0.0,49
+pDD65:mNG-puf1C237Yline4,5,mNG migration (%),0.0,43

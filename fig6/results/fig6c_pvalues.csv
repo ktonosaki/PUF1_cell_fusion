@@ -1,0 +1,2 @@
+panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
+Fig. 6c,Polytubey (%),pDD65:mNG-PUF1,pDD65:mNG-puf1C237Y,P = 0.00159,0.0015892341326706571,0.0015892341326706571,3,3,independent_line_mean,37.35918365608482,29.92936478952775,44.78900252264188,percentage_points,Welch t-test (two-sided),19.844037308463804,t,2.201472369708453,none,1,selected_panel,selected_panel,0.1
