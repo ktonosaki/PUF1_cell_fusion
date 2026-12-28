@@ -5,26 +5,61 @@ This repository contains source data and analysis scripts for the study of PUF1-
 ## Structure
 
 ```
-fig1/ … figS6/
+fig1/
   README.md
   data/
   scripts/
   plots/
   results/
-scripts/
+fig2/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+fig4/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+fig5/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+fig6/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+figS2/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+figS4/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+  source/
+figS5/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
+figS6/
+  README.md
+  data/
+  scripts/
+  plots/
+  results/
 requirements.txt
-run_all.py
-verify.py
 SOURCE_DATA_INDEX.csv
 ```
-
-Each figure has its own directory for data, scripts, plots and results. Common functions are stored in `scripts/`.
-
-## Reproduction
-
-```sh
-python -m pip install -r requirements.txt
-python run_all.py
-```
-
-Individual panels can be reproduced with their respective scripts, e.g. `python fig6/scripts/fig6h.py`.

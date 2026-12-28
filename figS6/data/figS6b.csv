@@ -1,0 +1,21 @@
+group,replicate,outcome,percent,positive_count_reconstructed,denominator
+sef17 pEC1.1:mNG-PUF1 line1,1,mNG migration (%),51.3157894736842,39,76
+sef17 pEC1.1:mNG-PUF1 line1,2,mNG migration (%),40.5405405405405,30,74
+sef17 pEC1.1:mNG-PUF1 line1,3,mNG migration (%),37.7049180327869,23,61
+sef17 pEC1.1:mNG-PUF1 line1,4,mNG migration (%),37.5,21,56
+sef17 pEC1.1:mNG-PUF1 line1,5,mNG migration (%),29.5081967213115,18,61
+sef17 pEC1.1:mNG-PUF1 line2,1,mNG migration (%),14.0350877192982,8,57
+sef17 pEC1.1:mNG-PUF1 line2,2,mNG migration (%),9.83606557377049,6,61
+sef17 pEC1.1:mNG-PUF1 line2,3,mNG migration (%),12.280701754386,7,57
+sef17 pEC1.1:mNG-PUF1 line2,4,mNG migration (%),14.5454545454545,8,55
+sef17 pEC1.1:mNG-PUF1 line2,5,mNG migration (%),11.7647058823529,6,51
+sef17 pEC1.1:mNG-PUF1 line3,1,mNG migration (%),25.0,15,60
+sef17 pEC1.1:mNG-PUF1 line3,2,mNG migration (%),35.1851851851852,19,54
+sef17 pEC1.1:mNG-PUF1 line3,3,mNG migration (%),36.6666666666667,22,60
+sef17 pEC1.1:mNG-PUF1 line3,4,mNG migration (%),33.9622641509434,18,53
+sef17 pEC1.1:mNG-PUF1 line3,5,mNG migration (%),35.7142857142857,20,56
+sef17 pEC1.1:mNG-PUF1 line4,1,mNG migration (%),46.5753424657534,34,73
+sef17 pEC1.1:mNG-PUF1 line4,2,mNG migration (%),52.7777777777778,38,72
+sef17 pEC1.1:mNG-PUF1 line4,3,mNG migration (%),55.2238805970149,37,67
+sef17 pEC1.1:mNG-PUF1 line4,4,mNG migration (%),57.1428571428571,40,70
+sef17 pEC1.1:mNG-PUF1 line4,5,mNG migration (%),49.2307692307692,32,65
