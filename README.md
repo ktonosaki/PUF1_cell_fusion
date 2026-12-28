@@ -61,5 +61,4 @@ figS6/
   plots/
   results/
 requirements.txt
-SOURCE_DATA_INDEX.csv
 ```
