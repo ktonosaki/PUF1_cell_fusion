@@ -1,2 +1,0 @@
-panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
-Fig. 4e,mNG migration (%),pDD65:mNG-PUF1,pDD65:mNG-puf1C237Y,P = 0.00178,0.0017787280535997,0.0017787280535997,3,3,independent_line_mean,90.440543534152,73.8004314431285,107.080655625176,percentage_points,Welch t-test (two-sided),23.2070298381018,t,2.01612139252904,none,1,selected_panel,selected_panel,0.1
