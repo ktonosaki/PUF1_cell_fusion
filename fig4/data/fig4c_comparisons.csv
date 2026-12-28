@@ -1,0 +1,9 @@
+panel,outcome,group1,group2,unit,adjustment,status,scope,permutation_sensitivity
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,DD65 line 1,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,DD65 line 2,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,DD65 line 3,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,DD65 line 4,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,MYB98 line 1,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,MYB98 line 3,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,MYB98 line 4,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True
+Fig. 4c,CFP-positive SY–CC fusion (%),sef17,MYB98 line 6,pistil,Holm,check_CFP_marker_and_ND,selected_panel,True

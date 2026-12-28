@@ -1,0 +1,2 @@
+panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
+Fig. 6h,Pollen tube-derived plastid detection (%),pDD65:mNG-PUF1,pDD65:mNG-puf1C237Y,P = 0.000252,0.0002515411986155634,0.0002515411986155634,3,3,independent_line_mean,0.7311412186012923,0.5765807275553356,0.885701709647249,percentage_points,Welch t-test (two-sided),13.452590306273354,t,3.772230185117827,none,1,selected_panel,selected_panel,0.1

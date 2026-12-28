@@ -1,0 +1,13 @@
+pistil_id,aniline_blue,positive,denominator,percent,group
+pistil_1,+,2,12,16.6666666666667,Aniline Blue-positive
+pistil_1,-,12,15,80.0,Aniline Blue-negative
+pistil_2,+,0,9,0.0,Aniline Blue-positive
+pistil_2,-,13,13,100.0,Aniline Blue-negative
+pistil_3,+,0,5,0.0,Aniline Blue-positive
+pistil_3,-,13,13,100.0,Aniline Blue-negative
+pistil_4,+,1,12,8.33333333333333,Aniline Blue-positive
+pistil_4,-,10,10,100.0,Aniline Blue-negative
+pistil_5,+,0,6,0.0,Aniline Blue-positive
+pistil_5,-,7,10,70.0,Aniline Blue-negative
+pistil_6,+,1,10,10.0,Aniline Blue-positive
+pistil_6,-,17,17,100.0,Aniline Blue-negative

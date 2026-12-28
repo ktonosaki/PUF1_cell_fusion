@@ -1,0 +1,11 @@
+panel,outcome,group1,group2,unit,adjustment,status,scope,permutation_sensitivity
+Fig. 1c,SE fusion defect (%),WT,sef17,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),WT,At5g52140 compl1,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),WT,At5g52140 compl2,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),WT,At5g52140 compl3,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),sef17,At5g52140 compl1,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),sef17,At5g52140 compl2,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),sef17,At5g52140 compl3,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),At5g52140 compl1,At5g52140 compl2,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),At5g52140 compl1,At5g52140 compl3,pistil,Holm,selected_panel_all_pairs,selected_panel,True
+Fig. 1c,SE fusion defect (%),At5g52140 compl2,At5g52140 compl3,pistil,Holm,selected_panel_all_pairs,selected_panel,True

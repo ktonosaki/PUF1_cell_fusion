@@ -1,0 +1,2 @@
+panel,outcome,group1,group2,unit,adjustment,status,scope,permutation_sensitivity
+Fig. 4e,mNG migration (%),pDD65:mNG-PUF1,pDD65:mNG-puf1C237Y,independent_line_mean,none,selected_panel,selected_panel,True

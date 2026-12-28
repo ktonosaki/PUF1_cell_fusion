@@ -1,0 +1,2 @@
+panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
+Fig. 5b,SY-CC fusion (%),Aniline Blue-positive,Aniline Blue-negative,P = 3.97e-05,3.97006988210801e-05,3.97006988210801e-05,6,6,paired_pistil,-85.8333333333333,-102.156846591729,-69.5098200749376,percentage_points,paired t-test (two-sided),-13.5167965416575,t,5.0,none,1,paired_raw_ovule_recount,selected_panel,0.03125
