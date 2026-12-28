@@ -1,0 +1,132 @@
+group,replicate,outcome,percent,denominator
+WT,1,SE fusion defect (%),12.280701754386,57
+WT,2,SE fusion defect (%),9.375,64
+WT,3,SE fusion defect (%),8.47457627118644,59
+WT,4,SE fusion defect (%),12.0689655172414,58
+WT,5,SE fusion defect (%),7.40740740740741,54
+WT,6,SE fusion defect (%),9.80392156862745,51
+sef17,1,SE fusion defect (%),76.9230769230769,65
+sef17,2,SE fusion defect (%),84.2857142857143,70
+sef17,3,SE fusion defect (%),70.4918032786885,61
+sef17,4,SE fusion defect (%),70.6896551724138,58
+sef17,5,SE fusion defect (%),66.6666666666667,45
+sef17,6,SE fusion defect (%),74.5454545454545,55
+pPUF1:PUF1-mNG in sef17 line1,1,SE fusion defect (%),35.7142857142857,70
+pPUF1:PUF1-mNG in sef17 line1,2,SE fusion defect (%),46.6666666666667,60
+pPUF1:PUF1-mNG in sef17 line1,3,SE fusion defect (%),42.1875,64
+pPUF1:PUF1-mNG in sef17 line1,4,SE fusion defect (%),43.9393939393939,66
+pPUF1:PUF1-mNG in sef17 line2,1,SE fusion defect (%),53.7037037037037,54
+pPUF1:PUF1-mNG in sef17 line2,2,SE fusion defect (%),48.1481481481481,54
+pPUF1:PUF1-mNG in sef17 line2,3,SE fusion defect (%),53.030303030303,66
+pPUF1:PUF1-mNG in sef17 line2,4,SE fusion defect (%),46.551724137931,58
+pPUF1:PUF1-mNG in sef17 line3,1,SE fusion defect (%),50.9433962264151,53
+pPUF1:PUF1-mNG in sef17 line3,2,SE fusion defect (%),50.8474576271186,59
+pPUF1:PUF1-mNG in sef17 line3,3,SE fusion defect (%),58.4905660377358,53
+pPUF1:PUF1-mNG in sef17 line3,4,SE fusion defect (%),46.551724137931,58
+pPUF1:PUF1-mNG in sef17 line4,1,SE fusion defect (%),51.0204081632653,49
+pPUF1:PUF1-mNG in sef17 line4,2,SE fusion defect (%),61.0169491525424,59
+pPUF1:PUF1-mNG in sef17 line4,3,SE fusion defect (%),59.3220338983051,59
+pPUF1:PUF1-mNG in sef17 line4,4,SE fusion defect (%),48.2142857142857,56
+pPUF1:PUF1-mNG in sef17 line5,1,SE fusion defect (%),40.8163265306122,49
+pPUF1:PUF1-mNG in sef17 line5,2,SE fusion defect (%),45.7627118644068,59
+pPUF1:PUF1-mNG in sef17 line5,3,SE fusion defect (%),41.3333333333333,75
+pPUF1:PUF1-mNG in sef17 line5,4,SE fusion defect (%),51.4705882352941,68
+pPUF1:mNG-PUF1 in sef17 line1,1,SE fusion defect (%),19.6078431372549,51
+pPUF1:mNG-PUF1 in sef17 line1,2,SE fusion defect (%),17.6470588235294,51
+pPUF1:mNG-PUF1 in sef17 line1,3,SE fusion defect (%),18.8679245283019,53
+pPUF1:mNG-PUF1 in sef17 line1,4,SE fusion defect (%),7.69230769230769,52
+pPUF1:mNG-PUF1 in sef17 line2,1,SE fusion defect (%),30.7692307692308,52
+pPUF1:mNG-PUF1 in sef17 line2,2,SE fusion defect (%),19.6078431372549,51
+pPUF1:mNG-PUF1 in sef17 line2,3,SE fusion defect (%),28.5714285714286,42
+pPUF1:mNG-PUF1 in sef17 line2,4,SE fusion defect (%),32.6923076923077,52
+pPUF1:mNG-PUF1 in sef17 line3,1,SE fusion defect (%),32.7586206896552,58
+pPUF1:mNG-PUF1 in sef17 line3,2,SE fusion defect (%),10.1694915254237,59
+pPUF1:mNG-PUF1 in sef17 line3,3,SE fusion defect (%),24.0740740740741,54
+pPUF1:mNG-PUF1 in sef17 line3,4,SE fusion defect (%),19.2982456140351,57
+pPUF1:mNG-PUF1 in sef17 line4,1,SE fusion defect (%),50.9090909090909,55
+pPUF1:mNG-PUF1 in sef17 line4,2,SE fusion defect (%),20.0,50
+pPUF1:mNG-PUF1 in sef17 line4,3,SE fusion defect (%),21.4285714285714,56
+pPUF1:mNG-PUF1 in sef17 line4,4,SE fusion defect (%),16.1290322580645,62
+pPUF1:mNG-PUF1 in sef17 line6,1,SE fusion defect (%),28.2608695652174,46
+pPUF1:mNG-PUF1 in sef17 line6,2,SE fusion defect (%),20.0,60
+pPUF1:mNG-PUF1 in sef17 line6,3,SE fusion defect (%),20.6896551724138,58
+pPUF1:mNG-PUF1 in sef17 line6,4,SE fusion defect (%),20.3389830508475,59
+pPUF1:mNG-PUF1 in sef17 line7,1,SE fusion defect (%),18.8679245283019,53
+pPUF1:mNG-PUF1 in sef17 line7,2,SE fusion defect (%),22.8070175438596,57
+pPUF1:mNG-PUF1 in sef17 line7,3,SE fusion defect (%),16.0714285714286,56
+pPUF1:mNG-PUF1 in sef17 line7,4,SE fusion defect (%),19.2307692307692,52
+pAGL62:mNG-PUF1 in sef17 line1,1,SE fusion defect (%),13.4328358208955,67
+pAGL62:mNG-PUF1 in sef17 line1,2,SE fusion defect (%),8.45070422535211,71
+pAGL62:mNG-PUF1 in sef17 line1,3,SE fusion defect (%),12.6984126984127,63
+pAGL62:mNG-PUF1 in sef17 line1,4,SE fusion defect (%),11.1111111111111,63
+pAGL62:mNG-PUF1 in sef17 line1,5,SE fusion defect (%),12.8571428571429,70
+pAGL62:mNG-PUF1 in sef17 line1,6,SE fusion defect (%),14.8148148148148,54
+pAGL62:mNG-PUF1 in sef17 line1,7,SE fusion defect (%),7.5,40
+pAGL62:mNG-PUF1 in sef17 line1,8,SE fusion defect (%),7.69230769230769,39
+pAGL62:mNG-PUF1 in sef17 line1,9,SE fusion defect (%),10.6382978723404,47
+pAGL62:mNG-PUF1 in sef17 line1,10,SE fusion defect (%),18.0,50
+pAGL62:mNG-PUF1 in sef17 line2,1,SE fusion defect (%),7.04225352112676,71
+pAGL62:mNG-PUF1 in sef17 line2,2,SE fusion defect (%),15.5844155844156,77
+pAGL62:mNG-PUF1 in sef17 line2,3,SE fusion defect (%),13.1147540983607,61
+pAGL62:mNG-PUF1 in sef17 line2,4,SE fusion defect (%),19.1176470588235,68
+pAGL62:mNG-PUF1 in sef17 line2,5,SE fusion defect (%),17.1428571428571,70
+pAGL62:mNG-PUF1 in sef17 line2,6,SE fusion defect (%),20.0,45
+pAGL62:mNG-PUF1 in sef17 line2,7,SE fusion defect (%),17.2413793103448,58
+pAGL62:mNG-PUF1 in sef17 line2,8,SE fusion defect (%),15.6862745098039,51
+pAGL62:mNG-PUF1 in sef17 line2,9,SE fusion defect (%),20.0,50
+pAGL62:mNG-PUF1 in sef17 line2,10,SE fusion defect (%),21.7391304347826,46
+pAGL62:mNG-PUF1 in sef17 line3,1,SE fusion defect (%),10.9090909090909,55
+pAGL62:mNG-PUF1 in sef17 line3,2,SE fusion defect (%),22.5806451612903,62
+pAGL62:mNG-PUF1 in sef17 line3,3,SE fusion defect (%),20.6896551724138,58
+pAGL62:mNG-PUF1 in sef17 line3,4,SE fusion defect (%),24.1935483870968,62
+pAGL62:mNG-PUF1 in sef17 line3,5,SE fusion defect (%),16.1290322580645,62
+pAGL62:mNG-PUF1 in sef17 line3,6,SE fusion defect (%),16.3265306122449,49
+pAGL62:mNG-PUF1 in sef17 line3,7,SE fusion defect (%),21.7391304347826,46
+pAGL62:mNG-PUF1 in sef17 line3,8,SE fusion defect (%),25.0,48
+pAGL62:mNG-PUF1 in sef17 line3,9,SE fusion defect (%),21.9512195121951,41
+pAGL62:mNG-PUF1 in sef17 line3,10,SE fusion defect (%),22.7272727272727,44
+pAGL62:mNG-PUF1 in sef17 line4,1,SE fusion defect (%),27.1186440677966,59
+pAGL62:mNG-PUF1 in sef17 line4,2,SE fusion defect (%),20.0,70
+pAGL62:mNG-PUF1 in sef17 line4,3,SE fusion defect (%),16.2162162162162,74
+pAGL62:mNG-PUF1 in sef17 line4,4,SE fusion defect (%),22.7272727272727,66
+pAGL62:mNG-PUF1 in sef17 line4,5,SE fusion defect (%),20.3125,64
+pAGL62:mNG-PUF1 in sef17 line4,6,SE fusion defect (%),18.0,50
+pAGL62:mNG-PUF1 in sef17 line4,7,SE fusion defect (%),18.8679245283019,53
+pAGL62:mNG-PUF1 in sef17 line4,8,SE fusion defect (%),16.3636363636364,55
+pAGL62:mNG-PUF1 in sef17 line4,9,SE fusion defect (%),21.1538461538462,52
+pAGL62:mNG-PUF1 in sef17 line4,10,SE fusion defect (%),15.0943396226415,53
+pAGL62:mNG-PUF1 in sef17 line5,1,SE fusion defect (%),24.6153846153846,65
+pAGL62:mNG-PUF1 in sef17 line5,2,SE fusion defect (%),21.8181818181818,55
+pAGL62:mNG-PUF1 in sef17 line5,3,SE fusion defect (%),17.2413793103448,58
+pAGL62:mNG-PUF1 in sef17 line5,4,SE fusion defect (%),15.2542372881356,59
+pAGL62:mNG-PUF1 in sef17 line5,5,SE fusion defect (%),18.4615384615385,65
+pAGL62:mNG-PUF1 in sef17 line5,6,SE fusion defect (%),25.0,40
+pAGL62:mNG-PUF1 in sef17 line5,7,SE fusion defect (%),17.3076923076923,52
+pAGL62:mNG-PUF1 in sef17 line5,8,SE fusion defect (%),16.6666666666667,48
+pAGL62:mNG-PUF1 in sef17 line5,9,SE fusion defect (%),22.2222222222222,54
+pAGL62:mNG-PUF1 in sef17 line5,10,SE fusion defect (%),18.5185185185185,54
+pAGL62:mNG-puf1C237Y in sef17 line1,1,SE fusion defect (%),67.3469387755102,49
+pAGL62:mNG-puf1C237Y in sef17 line1,2,SE fusion defect (%),72.5490196078431,51
+pAGL62:mNG-puf1C237Y in sef17 line1,3,SE fusion defect (%),65.3846153846154,52
+pAGL62:mNG-puf1C237Y in sef17 line1,4,SE fusion defect (%),65.3846153846154,52
+pAGL62:mNG-puf1C237Y in sef17 line1,5,SE fusion defect (%),66.6666666666667,51
+pAGL62:mNG-puf1C237Y in sef17 line2,1,SE fusion defect (%),71.7391304347826,46
+pAGL62:mNG-puf1C237Y in sef17 line2,2,SE fusion defect (%),68.8888888888889,45
+pAGL62:mNG-puf1C237Y in sef17 line2,3,SE fusion defect (%),78.5714285714286,42
+pAGL62:mNG-puf1C237Y in sef17 line2,4,SE fusion defect (%),73.469387755102,49
+pAGL62:mNG-puf1C237Y in sef17 line2,5,SE fusion defect (%),71.1864406779661,59
+pAGL62:mNG-puf1C237Y in sef17 line3,1,SE fusion defect (%),74.468085106383,47
+pAGL62:mNG-puf1C237Y in sef17 line3,2,SE fusion defect (%),66.6666666666667,36
+pAGL62:mNG-puf1C237Y in sef17 line3,3,SE fusion defect (%),82.0,50
+pAGL62:mNG-puf1C237Y in sef17 line3,4,SE fusion defect (%),77.3584905660377,53
+pAGL62:mNG-puf1C237Y in sef17 line3,5,SE fusion defect (%),78.0,50
+pAGL62:mNG-puf1C237Y in sef17 line4,1,SE fusion defect (%),80.0,55
+pAGL62:mNG-puf1C237Y in sef17 line4,2,SE fusion defect (%),75.5102040816327,49
+pAGL62:mNG-puf1C237Y in sef17 line4,3,SE fusion defect (%),80.0,50
+pAGL62:mNG-puf1C237Y in sef17 line4,4,SE fusion defect (%),76.0,50
+pAGL62:mNG-puf1C237Y in sef17 line4,5,SE fusion defect (%),73.6842105263158,57
+pAGL62:mNG-puf1C237Y in sef17 line5,1,SE fusion defect (%),75.0,48
+pAGL62:mNG-puf1C237Y in sef17 line5,2,SE fusion defect (%),69.8412698412698,63
+pAGL62:mNG-puf1C237Y in sef17 line5,3,SE fusion defect (%),71.6666666666667,60
+pAGL62:mNG-puf1C237Y in sef17 line5,4,SE fusion defect (%),74.1379310344828,58
+pAGL62:mNG-puf1C237Y in sef17 line5,5,SE fusion defect (%),61.2903225806452,62
