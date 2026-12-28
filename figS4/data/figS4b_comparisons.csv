@@ -1,9 +1,0 @@
-panel,outcome,group1,group2,unit,adjustment,status,scope,permutation_sensitivity
-Fig. S4b,Seed area (source units),WT,At5g52140 compl2,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,At5g52140 compl3,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,At5g52140CRI5,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,At5g52140CRI6,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,At5g52140CRI7,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,At5g52140CRI8,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,At5g52140CRI9,tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
-Fig. S4b,Seed area (source units),WT,sef17 (puf1C237Y),tube_mean,Holm,provisional_tube_independence_and_area_units,selected_panel,True
