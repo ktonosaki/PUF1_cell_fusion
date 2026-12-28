@@ -1,0 +1,17 @@
+panel,legacy_panel,endpoint,source_observation_unit,primary_analysis,input_csv,line_means_csv,statistics_csv,summary_csv,plot_pdf,additional_source_csv,panel_script
+Fig. 1c,1c,SE fusion defect,pistil,Welch: all 10 pairs; Holm,fig1/data/fig1c.csv,,fig1/results/fig1c_pvalues.csv,fig1/results/fig1c_summary.csv,fig1/plots/fig1c.pdf,,fig1/scripts/fig1c.py
+Fig. 1d,1d,SE fusion defect,pistil,Welch: 10 vs WT; Holm,fig1/data/fig1d.csv,,fig1/results/fig1d_pvalues.csv,fig1/results/fig1d_summary.csv,fig1/plots/fig1d.pdf,,fig1/scripts/fig1d.py
+Fig. 2b,2b,Normally developing seeds,silique,Welch,fig2/data/fig2b.csv,,fig2/results/fig2b_pvalues.csv,fig2/results/fig2b_summary.csv,fig2/plots/fig2b.pdf,,fig2/scripts/fig2b.py
+Fig. 2c,2c,SE fusion defect,pistil,Welch: all 6 pairs; Holm,fig2/data/fig2c.csv,,fig2/results/fig2c_pvalues.csv,fig2/results/fig2c_summary.csv,fig2/plots/fig2c.pdf,,fig2/scripts/fig2c.py
+Fig. 2d,2d,"0, 1, 2 pollen tubes",pistil,Welch: 11 planned; Holm,fig2/data/fig2d.csv,,fig2/results/fig2d_pvalues.csv,fig2/results/fig2d_summary.csv,fig2/plots/fig2d.pdf,,fig2/scripts/fig2d.py
+Fig. 4c,4c,mTFP1 in central cell,pistil,Welch: 8 vs mutant; Holm,fig4/data/fig4c.csv,,fig4/results/fig4c_pvalues.csv,fig4/results/fig4c_summary.csv,fig4/plots/fig4c.pdf,,fig4/scripts/fig4c.py
+Fig. 4e,4e,mNG in synergid cells,pistil; independent line mean for test,Welch,fig4/data/fig4e.csv,fig4/results/fig4e_line_means.csv,fig4/results/fig4e_pvalues.csv,fig4/results/fig4e_summary.csv,fig4/plots/fig4e.pdf,,fig4/scripts/fig4e.py
+Fig. 5b,S8b,SY–CC fusion by Aniline Blue staining,paired pistil,Paired t,fig5/data/fig5b.csv,,fig5/results/fig5b_pvalues.csv,fig5/results/fig5b_summary.csv,fig5/plots/fig5b.pdf,,fig5/scripts/fig5b.py
+Fig. 6b,5b,Pollen tube arrival,pistil; independent line mean,Welch,fig6/data/fig6b.csv,fig6/results/fig6b_line_means.csv,fig6/results/fig6b_pvalues.csv,fig6/results/fig6b_summary.csv,fig6/plots/fig6b.pdf,,fig6/scripts/fig6b.py
+Fig. 6c,5c,Polytubey,pistil; independent line mean,Welch,fig6/data/fig6c.csv,fig6/results/fig6c_line_means.csv,fig6/results/fig6c_pvalues.csv,fig6/results/fig6c_summary.csv,fig6/plots/fig6c.pdf,,fig6/scripts/fig6c.py
+Fig. 6e,5e,Aborted seeds,silique; independent line mean,Welch,fig6/data/fig6e.csv,fig6/results/fig6e_line_means.csv,fig6/results/fig6e_pvalues.csv,fig6/results/fig6e_summary.csv,fig6/plots/fig6e.pdf,,fig6/scripts/fig6e.py
+Fig. 6h,6g (quantitative; older 5g),Pollen tube-derived plastid detection,pistil; independent line mean,Welch,fig6/data/fig6h.csv,fig6/results/fig6h_line_means.csv,fig6/results/fig6h_pvalues.csv,fig6/results/fig6h_summary.csv,fig6/plots/fig6h.pdf,,fig6/scripts/fig6h.py
+Supplementary Fig. 2a,S2a,SE fusion defect,pistil,Descriptive,figS2/data/figS2a.csv,,,figS2/results/figS2a_summary.csv,figS2/plots/figS2a.pdf,,figS2/scripts/figS2a.py
+Supplementary Fig. 4b,S4b,Mean seed area,plant / tube mean,Welch: 8 vs WT; Holm,figS4/data/figS4b.csv,,figS4/results/figS4b_pvalues.csv,figS4/results/figS4b_summary.csv,figS4/plots/figS4b.pdf,figS4/source/figS4b_seed_areas.csv,figS4/scripts/figS4b.py
+Supplementary Fig. 5e,S5e,SE fusion defect,pistil; independent line mean for two contrasts,Welch: 24; Holm,figS5/data/figS5e.csv,figS5/results/figS5e_line_means.csv,figS5/results/figS5e_pvalues.csv,figS5/results/figS5e_summary.csv,figS5/plots/figS5e.pdf,,figS5/scripts/figS5e.py
+Supplementary Fig. 6b,S6b,mNG in central cell,pistil,Descriptive,figS6/data/figS6b.csv,,,figS6/results/figS6b_summary.csv,figS6/plots/figS6b.pdf,,figS6/scripts/figS6b.py
