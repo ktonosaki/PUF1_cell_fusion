@@ -1,2 +1,0 @@
-panel,outcome,group1,group2,figure_label,p_raw,p_adjusted,n1,n2,unit,mean_difference,ci95_low,ci95_high,difference_unit,test,statistic,statistic_type,df,adjustment,family_size,status,scope,p_exact_sensitivity
-Fig. 2b,Fertility (%),WT,sef17,P = 0.339,0.338894000509404,0.338894000509404,15,12,silique,1.70135218433333,-1.89681475775254,5.2995191264192,percentage_points,Welch t-test (two-sided),0.975754484449557,t,24.0635660994449,none,1,selected_panel,selected_panel,

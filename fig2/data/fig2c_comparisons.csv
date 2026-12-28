@@ -1,7 +1,0 @@
-panel,outcome,group1,group2,unit,adjustment,status,scope,permutation_sensitivity
-Fig. 2c,SE fusion defect (%),WT × WT,WT × sef17,pistil,Holm,selected_panel_all_pairs,selected_panel,True
-Fig. 2c,SE fusion defect (%),WT × WT,sef17 × WT,pistil,Holm,selected_panel_all_pairs,selected_panel,True
-Fig. 2c,SE fusion defect (%),WT × WT,sef17 × sef17,pistil,Holm,selected_panel_all_pairs,selected_panel,True
-Fig. 2c,SE fusion defect (%),WT × sef17,sef17 × WT,pistil,Holm,selected_panel_all_pairs,selected_panel,True
-Fig. 2c,SE fusion defect (%),WT × sef17,sef17 × sef17,pistil,Holm,selected_panel_all_pairs,selected_panel,True
-Fig. 2c,SE fusion defect (%),sef17 × WT,sef17 × sef17,pistil,Holm,selected_panel_all_pairs,selected_panel,True
